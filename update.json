@@ -1,4 +1,4 @@
 {
-  "version": "1.0-alpha34",
-  "notes": "**The audio page sits where the Setup page sits**\n\nTwo fixes for the audio panel: its canvas is now added centred, like the Setup overlay, so it no longer\nsits against the left edge on a screen wider than 1024x600; and the shadow under the panel's left edge\nis back.\n\nThat shadow is no longer something a screen asks for. It belongs to the frame: `paneScroll()` draws it\nwhenever the screen has a rail, before the pane goes in, so the draw order is right by construction.\nSetup and the audio page both get it without doing anything, and a new screen cannot forget it.\n"
+  "version": "1.0-alpha35",
+  "notes": "**Nothing behind the audio page any more**\n\nThe Audio panel now does what Setup does: it hangs off the window instead of living inside the\nlauncher card, and it hides the launcher while it is open. The card is wider than the 1024-wide\ncanvas on a screen that is wider in aspect, so the panel could not cover it — that leftover strip was\nthe Menu, or Home, showing through. It is gone.\n\nClosing the page puts the launcher back, and only if neither Setup nor Settings is the one hiding it.\n\n**Also in this build:** the notes now record the rule that both overlays belong to the window and not\nto the card, and that Audio and Setup share one frame.\n"
 }
