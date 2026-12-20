@@ -1,4 +1,4 @@
 {
-  "version": "1.0-alpha33",
-  "notes": "**Fixes the crash opening the audio panel**\n\nThe audio page crashed the moment it opened. The frame was reading the Setup screen's rail list to\nwork out its paging, and that list is null until Setup has been opened once — so the panel that is\nusually opened first, from the dashboard card, was the one that hit it. The frame now keeps the list\nit was given, and the audio rail always starts at the top instead of inheriting Setup's page.\n\nEverything from alpha32 is here: Setup and the audio page on one shared frame, the accent selected row\non both, and the audio page's 72 px bar, 30 % rail, panel gradient and right-hand column."
+  "version": "1.0-alpha34",
+  "notes": "**The audio page sits where the Setup page sits**\n\nTwo fixes for the audio panel: its canvas is now added centred, like the Setup overlay, so it no longer\nsits against the left edge on a screen wider than 1024x600; and the shadow under the panel's left edge\nis back.\n\nThat shadow is no longer something a screen asks for. It belongs to the frame: `paneScroll()` draws it\nwhenever the screen has a rail, before the pane goes in, so the draw order is right by construction.\nSetup and the audio page both get it without doing anything, and a new screen cannot forget it.\n"
 }
