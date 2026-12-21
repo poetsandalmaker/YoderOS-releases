@@ -1,4 +1,4 @@
 {
-  "version": "1.0-alpha65",
-  "notes": "**Fixes the wrong page after choosing an Aux app**\n\nalpha64 landed you in Setup's Audio pane instead of the Audio page. Those are two different screens with the same name, and the picker was returning to the wrong one. It now returns to the Audio page you started from, with the source you were playing still selected.\n\nEverything else in alpha64 stands: choosing an Aux app saves it without opening it, and tapping Aux with an app already saved is what opens it.\n"
+  "version": "1.0-alpha66",
+  "notes": "**Aux menu, three small things**\n\nLong-pressing Aux when no app was set offered to remove something that wasn't there. It goes straight to the app list now, so the tap and the long press land in the same place until an app exists.\n\nThe action reads **Change AUX app** instead of the generic \"Change app or function\", and it is translated in all thirteen languages.\n\nRemoving the app now leaves the source page with nothing selected when Aux was the source you had chosen — no more a lit Aux tile with nothing behind it. If a radio station was playing, it stays selected: removing an Aux app doesn't stop the radio.\n"
 }
