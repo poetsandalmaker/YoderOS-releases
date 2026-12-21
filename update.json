@@ -1,4 +1,4 @@
 {
-  "version": "1.0-alpha64",
-  "notes": "**Choosing an Aux app no longer opens it**\n\nPicking an app in the Aux picker saved it and then launched it, which put the app in front of the page you were on. Now it saves and returns you to the sources with nothing launched.\n\nTapping Aux with nothing chosen opens the picker without moving the selection either, so whatever is playing stays selected — and if nothing was, nothing is. Tapping Aux once an app is saved is still what opens it.\n\nAlso in this build, from the same afternoon's list: the 650 ms hold to reorder, tiles that sink under your finger, the Display pill following the dark theme, brightness reaching zero with a finger slide across the steps, and the clock holding still with tabular figures.\n"
+  "version": "1.0-alpha65",
+  "notes": "**Fixes the wrong page after choosing an Aux app**\n\nalpha64 landed you in Setup's Audio pane instead of the Audio page. Those are two different screens with the same name, and the picker was returning to the wrong one. It now returns to the Audio page you started from, with the source you were playing still selected.\n\nEverything else in alpha64 stands: choosing an Aux app saves it without opening it, and tapping Aux with an app already saved is what opens it.\n"
 }
